@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "nearness_4u")(type "KiCad")(uri "${KIPRJMOD}/nearness_4u.kicad_sym")(options "")(descr ""))
+)
